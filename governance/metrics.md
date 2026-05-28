@@ -1,4 +1,7 @@
 # Governance Metrics
+
+**Русский** · [English](metrics_EN.md)
+
 > Governance Version: 1.1 | Проект: ai-switcher / Council Room
 > Обновлять после каждой завершённой фазы.
 

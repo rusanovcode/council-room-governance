@@ -1,5 +1,7 @@
 # Пример: правильный STATUS отчёт
 
+**Русский** · [English](good_status_report_EN.md)
+
 > Паттерны: DONE с реальной верификацией, NO_CHANGE_REQUIRED с объяснением
 
 ---

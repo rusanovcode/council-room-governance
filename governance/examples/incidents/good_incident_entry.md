@@ -1,5 +1,7 @@
 # Пример: правильно оформленный инцидент
 
+**Русский** · [English](good_incident_entry_EN.md)
+
 > Паттерн: S2 инцидент с dual control — executor предложил, reviewer подтвердил severity
 
 ## Контекст

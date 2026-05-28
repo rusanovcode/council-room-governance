@@ -1,5 +1,7 @@
 # Пример: зависший дебат (Stale Debate Detection)
 
+**Русский** · [English](stale_debate_example_EN.md)
+
 > Паттерн: агенты повторяют аргументы — Stale Detection срабатывает
 
 ## Контекст

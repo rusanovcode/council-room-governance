@@ -1,5 +1,7 @@
 # Пример: Hallucinated certainty → инцидент (реальный случай R53)
 
+**Русский** · [English](fake_verification_case_EN.md)
+
 > Паттерн: агент уверен без проверки — U+2019 vs U+0027 в regex
 
 ## Контекст

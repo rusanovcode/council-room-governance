@@ -1,5 +1,7 @@
 # AGENT WORKFLOW PLAYBOOK — Appendix: Real Chat Examples
 
+[Русский](AGENT_WORKFLOW_PLAYBOOK_EXAMPLES.md) · **English**
+
 > Companion to AGENT_WORKFLOW_PLAYBOOK_EN.md (Governance v1.1).
 > Extracted from Council Room sessions: ai-switcher project (2026-05-25) and game_agent (2026-05-22).
 > Use as reference — copy the structure, substitute your data.

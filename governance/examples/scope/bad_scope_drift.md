@@ -1,5 +1,7 @@
 # Пример: scope drift (антипаттерн)
 
+**Русский** · [English](bad_scope_drift_EN.md)
+
 > Паттерн: агент молча расширяет scope — INCIDENT материал
 
 ## Контекст

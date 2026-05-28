@@ -1,4 +1,7 @@
 # Incident Log — ai-switcher / Council Room
+
+**Русский** · [English](INCIDENT_LOG_EN.md)
+
 > Governance Version: 1.1
 > Добавлять запись при каждом сбое, который занял >3 раунда или создал неверное поведение.
 > Incident Log — не blame, а иммунная система проекта.

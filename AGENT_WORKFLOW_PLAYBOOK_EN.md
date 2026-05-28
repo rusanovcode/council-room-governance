@@ -1,6 +1,8 @@
 # AGENT WORKFLOW PLAYBOOK
 ## Step-by-Step Agent Regulation — Before, During, and After Development
 
+[Русский](AGENT_WORKFLOW_PLAYBOOK.md) · **English**
+
 > Governance Version: 1.1 | Date: 2026-05-28  
 > Based on analysis of chats, TZ (Technical Specification) documents, reports, and AGENTS.md from Council Room / game_agent / MMORPG_AI projects  
 > Frozen after round 7 review. Next changes only based on real incidents (v1.2).

@@ -1,5 +1,7 @@
 # AGENT WORKFLOW PLAYBOOK — Приложение: Реальные примеры из чатов
 
+**Русский** · [English](AGENT_WORKFLOW_PLAYBOOK_EXAMPLES_EN.md)
+
 > Дополнение к AGENT_WORKFLOW_PLAYBOOK.md (Governance v1.1).
 > Извлечены из сессий Council Room: проект ai-switcher (2026-05-25) и game_agent (2026-05-22).
 > Используй как образцы — копируй структуру, подставляй свои данные.

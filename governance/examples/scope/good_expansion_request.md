@@ -1,5 +1,7 @@
 # Пример: легальное расширение scope (Scope Expansion Request)
 
+**Русский** · [English](good_expansion_request_EN.md)
+
 > Паттерн: агент обнаружил, что scope недостаточен — использует протокол
 
 ## Контекст

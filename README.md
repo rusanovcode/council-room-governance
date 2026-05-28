@@ -1,5 +1,7 @@
 # Council Room Governance — Agent Workflow Playbook
 
+**Русский** · [English](README_EN.md)
+
 Методология управления AI-агентами на полном цикле разработки (SDLC): **до / во время / после**. Регламент выкристаллизовался через 7 раундов внешнего ревью и заморожен как **Governance v1.1**.
 
 ## Что это
@@ -22,6 +24,8 @@ Council Room — локальный дебат-сервер, где два аг�
 | [AGENT_WORKFLOW_PLAYBOOK_EXAMPLES.md](AGENT_WORKFLOW_PLAYBOOK_EXAMPLES.md) | Приложение: реальные примеры из чатов (RU) |
 | [AGENT_WORKFLOW_PLAYBOOK_EXAMPLES_EN.md](AGENT_WORKFLOW_PLAYBOOK_EXAMPLES_EN.md) | Appendix: real chat examples (EN) |
 | [governance/](governance/) | VERSION, метрики, журнал инцидентов, примеры применения правил |
+
+Все документы доступны на двух языках: русский — основной файл, английский — файл с суффиксом `_EN`. Файлы в `governance/` тоже имеют `_EN`-версии (`VERSION_EN.md`, `metrics_EN.md`, `INCIDENT_LOG_EN.md`, `*_EN.md` в `examples/`).
 
 Структура частей (0–10): системные принципы · до разработки · во время · после · спец-случаи · структура ТЗ · шаблоны промтов · handover · быстрый справочник · субагенты · метрики governance.
 

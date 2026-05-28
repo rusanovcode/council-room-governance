@@ -1,65 +1,67 @@
-# Governance Version History
+# История версий Governance
 
-## v1.1 — FROZEN 2026-05-28
+**Русский** · [English](VERSION_EN.md)
 
-### Status: FROZEN — operational validation phase
+## v1.1 — ЗАМОРОЖЕНА 2026-05-28
 
-### Accepted principles
+### Статус: ЗАМОРОЖЕНА — фаза операционной валидации
 
-1. **Policy first, tooling second** — this document defines governance semantics. Enforcement tools are a separate layer.
-2. **Human-readable primary** — human text = source of intent. Machine-readable (phase-policy.yaml) = enforcement supplement.
-3. **Incident-first evolution** — v1.2 is created only after operational incidents demand it.
-4. **Binary execution status** — DONE / BLOCKED / FAIL / NO_CHANGE_REQUIRED. No confidence as a replacement.
-5. **Governance ≠ overhead** — if governance overhead exceeds implementation time, downgrade mode (with user approval).
+### Принятые принципы
 
-### What's in v1.1
+1. **Policy first, tooling second** — этот документ задаёт семантику governance. Инструменты enforcement — отдельный слой.
+2. **Human-readable primary** — текст для человека = источник намерения. Machine-readable (phase-policy.yaml) = дополнение для enforcement.
+3. **Incident-first evolution** — v1.2 создаётся только тогда, когда этого требуют операционные инциденты.
+4. **Binary execution status** — DONE / BLOCKED / FAIL / NO_CHANGE_REQUIRED. Никакого confidence вместо статуса.
+5. **Governance ≠ overhead** — если накладные расходы governance превышают время реализации, режим понижается (с одобрения пользователя).
 
-| Section | What was added |
+### Что входит в v1.1
+
+| Раздел | Что добавлено |
 |---|---|
-| 0.3 | Operation Modes: LIGHT / STANDARD / STRICT / CRITICAL |
-| 0.4 | Policy vs Enforcement separation |
-| 0.5 | Governance Override (emergency mode) |
-| 1.2 | Debate Budget + Stale Detection + DEBATE_COMPLETE + CONFIDENCE per claim |
-| 1.2 | BLOCKING_CONTRADICTION / RESEARCH_UNCERTAINTY taxonomy |
+| 0.3 | Режимы работы: LIGHT / STANDARD / STRICT / CRITICAL |
+| 0.4 | Разделение Policy vs Enforcement |
+| 0.5 | Governance Override (аварийный режим) |
+| 1.2 | Debate Budget + Stale Detection + DEBATE_COMPLETE + CONFIDENCE по каждому claim |
+| 1.2 | Таксономия BLOCKING_CONTRADICTION / RESEARCH_UNCERTAINTY |
 | 1.4 | Machine-readable policy (phase-policy.yaml) + branch policy |
-| 1.5 | Gate checklist: max(Mode, Tier), allowed action types |
-| 2.3 | NO_CHANGE_REQUIRED as valid status |
+| 1.5 | Чеклист gate: max(Mode, Tier), разрешённые типы действий |
+| 2.3 | NO_CHANGE_REQUIRED как валидный статус |
 | 3.6 | Reviewer Conflict Rule |
 | 4.8 | Dependency Governance |
-| 4.9 | Known AI Failure Modes (10 patterns + Verification Anti-Patterns + Governance Fatigue) |
-| 4.10 | Incident Log with dual control + S1/S2/S3 severity |
+| 4.9 | Известные режимы отказа AI (10 паттернов + Verification Anti-Patterns + Governance Fatigue) |
+| 4.10 | Incident Log с dual control + severity S1/S2/S3 |
 | 4.11 | Decision Freeze |
 | 4.12 | Scope Expansion Protocol |
 | 10/11 | Governance Metrics |
 
-### Change policy
+### Политика изменений
 
-**v1.2 requires ALL of:**
-- [ ] 2+ completed real projects running on v1.1
-- [ ] ≥5 entries in INCIDENT_LOG.md
-- [ ] Measurable friction in ≥2 metrics (consistently above target)
-- [ ] A specific failure mode that v1.1 does not cover
+**v1.2 требует ВСЕХ условий:**
+- [ ] 2+ завершённых реальных проекта на v1.1
+- [ ] ≥5 записей в INCIDENT_LOG.md
+- [ ] Measurable friction в ≥2 метриках (стабильно выше нормы)
+- [ ] Конкретный failure mode, который v1.1 не покрывает
 
-**Prohibited additions without operational evidence:**
-- Formal logic layers
+**Запрещённые добавления без операционных данных:**
+- Слои формальной логики
 - Ontology / DSL
-- Auto-decision AI
-- Weighted confidence algebra
+- AI с автоматическим принятием решений
+- Взвешенная алгебра confidence
 - Meta-governance
 
-### Roadmap (not in v1.1 spec — requires operational validation first)
+### Roadmap (не входит в спецификацию v1.1 — сначала требуется операционная валидация)
 
-**Minimal governance CLI** — utilities only, no orchestration:
+**Минимальный governance CLI** — только утилиты, без оркестрации:
 ```
 governance-cli validate --checklist docs/phaseN_checklist.md
 governance-cli metrics --phase phaseN --append governance/metrics.md
 governance-cli incident --new
 ```
-Reads `phase-policy.yaml`. Does not make decisions. Does not run agent code.
-Implement only after v1.1 operational trials produce friction data.
+Читает `phase-policy.yaml`. Не принимает решений. Не запускает код агентов.
+Реализовать только после того, как операционные испытания v1.1 дадут данные о friction.
 
 ---
 
-## v1.0 — 2026-05-28 (superseded)
+## v1.0 — 2026-05-28 (заменена)
 
-Initial document. Single operation mode (effectively STRICT). No debate budget, no incident system, no failure taxonomy.
+Первоначальный документ. Единственный режим работы (по сути STRICT). Без debate budget, без системы инцидентов, без таксономии отказов.
